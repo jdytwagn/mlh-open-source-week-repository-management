@@ -1,0 +1,7 @@
+# Core application and authentication
+/src/app.py @jdytwagn
+/src/backend/database.py @jdytwagn
+/src/backend/routers/auth.py @jdytwagn
+
+# Website frontend
+/src/static/ @jdytwagn
