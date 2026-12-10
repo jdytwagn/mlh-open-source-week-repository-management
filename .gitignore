@@ -1,0 +1,24 @@
+# Python backend and credentials
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.env
+venv/
+.venv/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Local runtime and test artifacts
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS metadata
+.DS_Store
+Thumbs.db
